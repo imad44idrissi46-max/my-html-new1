@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tp menu</title>
+    <style>
+        h1 {
+            color: red;
+            text-align: center;
+            font-family: arial, verdana, sans-serif;
+        }
+
+        p {
+            width: 1350px;
+            height: 50px;
+            background-color: rgb(7, 134, 219);
+            color: white;
+            word-spacing: 20px;
+            text-align: center;
+            font-family: ' lucida console', monospace;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+        }
+
+        h2 {
+            color: rgb(12, 12, 163);
+            text-align: center;
+            font-family: comic sans MS, cursive;
+        }
+
+        h4 {
+            font-family: arial, verdana, sans-serif;
+            color: rgb(10, 185, 10);
+
+        }
+
+        li {
+            font-family: arial, verdana, sans-serif;
+
+        }
+
+        fieldset {
+            border-radius: 8px;
+            background-color: white;
+            border: solid white;
+            padding: auto;
+            margin-top: -220px;
+            text-align: left;
+            width: 600px;
+
+        }
+
+        h3 {
+            text-align: center;
+            font-family: arial, verdana, sans-serif;
+
+        }
+
+        .button1 {
+            border-radius: 0;
+
+            padding: 10px 20px;
+            border: none;
+
+        }
+
+        .button2 {
+            border-radius: 0;
+
+            padding: 10px 20px;
+            border: none;
+        }
+
+        .label1 {
+            margin-right: 50px;
+            font-family: arial, verdana, sans-serif;
+            font-weight: bold;
+
+
+        }
+
+        .radio {
+            margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body style="background-color: rgb(197, 192, 192);">
+    <h1>TP CSS COMPLET</h1>
+    <p> Accueil Formulaire Listes Contact</p>
+    <h2>Page avec Menu, Formulaire et Listees</h2>
+    <h4> Liste non ordonnée </h4>
+    <ul>
+        <li type="square" style="width:20px ;"> HTML</li>
+        <li type="square" style="width:20px ;"> CSS</li>
+        <li type="square" style="width:20px ;"> JavaScript</li>
+
+    </ul>
+    <h4> Liste ordonnée </h4>
+    <ol>
+        <li> analyse</li>
+        <li> conception</li>
+        <li> Développement</li>
+
+    </ol>
+    <div style="display: flex;justify-content:center;text-align: center;">
+        <fieldset>
+            <h3>Formulaire d'inscription</h3>
+            <label class="label1"> Nom:</label>
+            <input type="text" required style="width: 400px; padding: 3px;">
+            <br><br>
+            <label class="label1">Email:</label>
+            <input type="email" required style="width: 400px; padding: 3px;">
+            <br><br>
+            <label class="label1"> Sexe :</label>
+            <input type="radio">
+            <label class="radio">Homme</label>
+            <input type="radio">
+            <label>Femme</label>
+            <br><br>
+            <label class="label1">Langage :</label>
+            <input type="checkbox">
+            <label>HTML</label>
+            <input type="checkbox">
+            <label>CSS</label>
+            <input type="checkbox">
+            <label>JS</label>
+            <br> <br>
+            <label class="label1"> Niveau :</label>
+            <select style="width: 375px;">
+                <option>Technicien</option>
+                <option>TS</option>
+                <option>S</option>
+
+            </select>
+            <br><br>
+            <center>
+                <div class="button1">
+                    <button type="button" class="cancel-btn"
+                        style="width: 100px; height: 30px; border-radius: 0; background-color: #027a04; color: white; ">Envoyer</button>
+
+
+                    <button
+                        style="width: 100px; height: 30px; border-radius: 0; background-color: #767a76; color: rgb(119, 116, 116);color: white;">Annuler</button>
+
+
+        </fieldset>
+    </div>
+    </center>
+
+</body>
+
+</html>
